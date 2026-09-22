@@ -7,5 +7,8 @@
 - 🛠️ Stack: n8n (certified), FastAPI, Supabase, OpenAI Agents SDK, LangGraph, CrewAI, Mistral AI, MCP
 - 📫 Reach me: syedahafsa772@gmail.com 
 
+tResolv → https://tresolv.online
+LinkedIn → https://www.linkedin.com/in/syeda-hafsa-67b7342ab
+
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/syeda-hafsa-67b7342ab/) · [Facebook](https://www.facebook.com/syeda.hafsa.357776/) · [Instagram](https://instagram.com/syedahafsa832)
+ [Facebook](https://www.facebook.com/syeda.hafsa.357776/) · [Instagram](https://instagram.com/syedahafsa832)
