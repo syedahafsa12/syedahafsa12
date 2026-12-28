@@ -1,66 +1,48 @@
-<div align="center">
-
-<img src="assets/hafsa-profile-banner.svg" alt="Hello, I'm Hafsa — AI engineer and full-stack developer" width="100%" />
-
 # Syeda Hafsa
 
-**AI Engineer · Full-Stack Developer · Founder**
+**AI Engineer & Full-Stack Developer**
 
-[Portfolio](https://syedahafsa.work/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/syeda-hafsa-67b7342ab/) &nbsp;·&nbsp; [Email](mailto:syedahafsa772@gmail.com)
+I build AI agents, SaaS products and custom web applications, from backend APIs and databases to the user interface.
 
-</div>
+[Portfolio](https://syedahafsa.work/) · [LinkedIn](https://www.linkedin.com/in/syeda-hafsa-67b7342ab/) · [Email](mailto:syedahafsa772@gmail.com)
 
-I build AI agents, SaaS products and full-stack applications that solve real problems. My work spans product development, agent orchestration, backend systems, data processing and user interfaces.
+**Open to remote AI engineering, full-stack and founding engineer roles.**
 
-I'm the founder of [tResolv](https://tresolv.online), part of AI CODERS, and an assistant teacher at the Governor Sindh IT Initiative.
+<img src="assets/rose-divider.svg" alt="" width="100%" />
 
-**Open to AI engineering, full-stack engineering and founding engineer opportunities, including remote roles.**
+## Selected projects
 
-## ✿ Selected work
-
-A few things I've built, from client software to experimental products.
-
-| Project | What it does | Explore |
+| Project | Engineering work | Explore |
 | :--- | :--- | :--- |
-| **tResolv** | AI customer support for Shopify merchants: answers questions, checks orders, tracks deliveries and hands off to humans. | [Product ↗](https://tresolv.online) |
-| **Project Cost Control** | Client software that brings budgets, purchase orders and recorded costs into one view, with reconciliation and source traceability. | [Portfolio ↗](https://syedahafsa.work/) |
-| **Lunex** | A lunar exploration and mission-planning prototype combining terrain visualization with NASA/JPL ephemerides. | [Source code ↗](https://github.com/syedahafsa12/lunex) |
-| **Agentic Commerce** | A proof of concept for connecting shopping agents with merchant APIs, MCP integrations and structured web data. | [Source code ↗](https://github.com/syedahafsa12/website_connector_ecommerce) |
-| **LearnFlow** | An AI-assisted Python learning platform with specialized tutoring agents and a teacher dashboard. | [Source code ↗](https://github.com/syedahafsa12/learnflow-app) |
+| **tResolv** | AI customer support for Shopify merchants, with order lookup, delivery tracking and human handoff. | [Product](https://tresolv.online) |
+| **Project Cost Control** | Client application for reconciling project budgets, purchase orders and recorded expenses, with review workflows and source traceability. | [Portfolio](https://syedahafsa.work/) |
+| **Lunex** | Lunar exploration prototype with 3D terrain, elevation maps and NASA/JPL ephemeris integration. | [Code](https://github.com/syedahafsa12/lunex) |
+| **Agentic Commerce** | Agent-to-merchant integrations using REST, MCP, PostgreSQL, scoped authorization and policy controls. | [Code](https://github.com/syedahafsa12/website_connector_ecommerce) |
+| **LearnFlow** | AI-assisted Python learning platform with specialized tutoring agents and teacher dashboards. | [Code](https://github.com/syedahafsa12/learnflow-app) |
 
-Some commercial projects have private source code. Their public product pages and portfolio are the best places to explore the work.
+Commercial source code is kept private. See the portfolio and product links for those projects.
 
-## ✿ My engineering toolkit
+## Technical skills
 
-| Area | Technologies |
+| | |
 | :--- | :--- |
-| Languages | Python, TypeScript, JavaScript, SQL |
-| AI & agents | OpenAI Agents SDK, LangGraph, LangChain, MCP, RAG |
-| Frontend | React, Next.js, Astro |
-| Backend & data | FastAPI, PostgreSQL, Supabase |
-| Automation & infrastructure | n8n, Git, GitHub, Docker |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **AI engineering** | Agent orchestration, tool calling, RAG, MCP, OpenAI Agents SDK, LangGraph |
+| **Backend** | FastAPI, REST APIs, PostgreSQL, Supabase |
+| **Frontend** | React, Next.js, Astro |
+| **Development** | Git, GitHub, Docker, n8n |
 
-## ✿ Exploring open source
+## Experience
 
-I enjoy understanding how existing systems work and exploring improvements through public pull requests.
+- **Founder, [tResolv](https://tresolv.online)** — building an AI customer support product for e-commerce.
+- **AI CODERS** — developing AI-powered and full-stack applications for clients.
+- **Assistant Teacher, Governor Sindh IT Initiative** — teaching AI and programming.
 
-- [Optics Framework #945](https://github.com/mozarkai/optics-framework/pull/945) — proposed a natural-language visual locator for UI testing.
-- [n8n Nod #1118](https://github.com/n8n-io/nod/pull/1118) — proposed a fix for stale resources during Windows desktop updates.
+## More code
 
-These are closed, unmerged proposals, shared as examples of technical investigation rather than shipped upstream changes.
-
-## ✿ A little more about me
-
-- Building AI products and custom applications with AI CODERS.
-- Teaching AI and programming alongside building software.
-- Interested in reliable agents, thoughtful developer experience and the small details that make a product easier to use.
+- [Skills Library](https://github.com/syedahafsa12/skills-library) — reusable skills for AI agent development.
+- [Document Q&A](https://github.com/syedahafsa12/rag-langchain) — retrieval-augmented generation with LangChain and FAISS.
 
 ---
 
-<div align="center">
-
-<sub>Always curious. Always building. ♡</sub>
-
 [syedahafsa.work](https://syedahafsa.work/)
-
-</div>
